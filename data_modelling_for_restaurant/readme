@@ -1,0 +1,11 @@
+Little Lemon SQL Project
+=========================
+
+This project contains a professionally structured SQL schema and several stored procedures used to manage and analyze operational data for the restaurant "Little Lemon."
+
+The project includes:
+- Database schema (tables for bookings, employees, menus, orders, etc.)
+- Stored procedures for analytics (peak hours, guest status, sales reports)
+- SQL queries used to retrieve managerial, operational, and financial insights
+
+

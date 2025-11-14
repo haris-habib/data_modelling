@@ -1,0 +1,8 @@
+This project implements the backend database logic for a restaurant management system.
+It demonstrates:
+- Database design (tables, keys, relationships)
+- Use of stored procedures for real business tasks
+- Analytical SQL queries for reports
+- Clean, production-style SQL formatting
+
+The goal of the project is to showcase intermediate-to-advanced SQL skills.
